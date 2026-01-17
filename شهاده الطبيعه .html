@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>شهادة الطبيعة على سلطة السيد المسيح و قبول السيد المسيح للسجود</title>
+  <meta name="description" content="كيف أطاعت الطبيعة يسوع كخالقها؟ دراسة في سلطانه على البحر، الرياح، والخلق.">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #4caf50;
+      --primary-light: #81c784;
+      --bg: #000;
+      --text: #e0e0e0;
+      --border-radius: 14px;
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: linear-gradient(135deg, var(--bg), #0a1a0a);
+      color: var(--text);
+      line-height: 2.3;
+      text-align: right;
+      padding: 35px 20px;
+      min-height: 100vh;
+      font-size: 1.8rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* تأثير النجوم */
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    .star {
+      position: absolute;
+      background-color: #fff;
+      border-radius: 50%;
+      animation: twinkle linear infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 60px;
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 30px;
+    }
+
+    h1 {
+      font-size: 3.1rem;
+      color: var(--primary);
+      margin-bottom: 15px;
+      text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: 2.3rem;
+      color: #ffffff;
+      margin: 50px 0 25px;
+      padding: 20px 35px;
+      background: rgba(76, 175, 80, 0.15);
+      border-right: 6px solid var(--primary);
+      border-radius: var(--border-radius);
+      display: inline-block;
+      font-weight: 700;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      transition: var(--transition);
+    }
+
+    h2:hover {
+      background: rgba(76, 175, 80, 0.2);
+      transform: scale(1.02);
+    }
+
+    p {
+      font-size: 1.8rem;
+      margin-bottom: 28px;
+      max-width: 950px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0 15px;
+      letter-spacing: -0.02em;
+    }
+
+    blockquote {
+      font-size: 1.9rem;
+      font-style: italic;
+      color: var(--primary-light);
+      border-right: 6px solid var(--primary);
+      padding: 28px 40px;
+      margin: 40px auto;
+      background: rgba(76, 175, 80, 0.12);
+      border-radius: var(--border-radius);
+      max-width: 880px;
+      line-height: 2.4;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      position: relative;
+    }
+
+    blockquote::before {
+      content: "“";
+      font-size: 5rem;
+      color: rgba(76, 175, 80, 0.15);
+      position: absolute;
+      top: -20px;
+      right: 20px;
+    }
+
+    .navigation {
+      text-align: center;
+      margin-top: 80px;
+      padding: 40px 20px;
+      border-top: 1px solid var(--primary);
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #b3e5fc;
+      font-size: 1.6rem;
+      font-weight: bold;
+      padding: 16px 30px;
+      border: 2px solid var(--primary);
+      border-radius: var(--border-radius);
+      background: rgba(76, 175, 80, 0.1);
+      transition: var(--transition);
+      min-width: 180px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .nav-links a:hover {
+      background: var(--primary);
+      color: #fff;
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(76, 175, 80, 0.5);
+    }
+
+    /* زر العودة إلى الأعلى */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      width: 50px;
+      height: 50px;
+      background: var(--primary);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.4s ease;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      transform: scale(1.1);
+      background: #388e3c;
+    }
+
+    /* اسم المؤلف */
+    .footer-name {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      font-size: 1.4rem;
+      color: var(--primary-light);
+      font-weight: bold;
+      font-family: 'Tajawal', sans-serif;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 12px 18px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      z-index: 999;
+      border: 1px solid var(--primary);
+      transition: var(--transition);
+    }
+
+    .footer-name:hover {
+      color: #c8f08a;
+      background: rgba(0, 0, 0, 0.9);
+      transform: scale(1.05);
+    }
+
+    /* زر الطباعة */
+    .print-btn {
+      display: block;
+      margin: 40px auto 20px;
+      padding: 14px 28px;
+      font-size: 1.6rem;
+      font-family: 'Tajawal', sans-serif;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: var(--border-radius);
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      max-width: 300px;
+    }
+
+    .print-btn:hover {
+      background: #388e3c;
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(76, 175, 80, 0.5);
+    }
+
+    /* تحسينات للجوال */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+      h2 {
+        font-size: 2rem;
+      }
+      p, blockquote {
+        font-size: 1.6rem;
+      }
+      .nav-links a {
+        font-size: 1.4rem;
+        padding: 14px 24px;
+      }
+      .print-btn {
+        font-size: 1.5rem;
+        padding: 12px 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.8rem;
+      }
+      p, blockquote {
+        font-size: 1.5rem;
+      }
+      .footer-name, .back-to-top {
+        left: 15px;
+        bottom: 15px;
+      }
+      .footer-name {
+        font-size: 1.2rem;
+        padding: 10px 14px;
+      }
+      .back-to-top {
+        width: 45px;
+        height: 45px;
+        font-size: 1.5rem;
+      }
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+      }
+      .nav-links a {
+        width: 100%;
+        max-width: 300px;
+      }
+      .print-btn {
+        width: 90%;
+        max-width: none;
+        font-size: 1.4rem;
+      }
+    }
+
+    /* دعم الطباعة */
+    @media print {
+      body {
+        background: white;
+        color: black;
+        font-size: 16pt;
+      }
+      .back-to-top, .footer-name, .stars, .print-btn {
+        display: none;
+      }
+      h1, h2 {
+        color: #2e7d32;
+      }
+      blockquote {
+        border-right: 5px solid var(--primary);
+        color: #2e7d32;
+        background: #f9f9f9;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- نجوم الخلفية -->
+  <div class="stars" id="stars"></div>
+
+  <div class="header">
+    <h1>شهادة الطبيعة على سلطة السيد المسيح</h1>
+    <p style="font-size: 1.6rem; color: #aaa;">
+      كيف أطاعت الرياح والبحر وكل العناصر كلمته؟
+    </p>
+  </div>
+
+  <main>
+    <p>
+      لم يُعرف يسوع فقط من خلال كلماته أو معجزاته، بل من خلال <strong>خضوع الطبيعة له كخالقها</strong>. 
+      فالرياح، البحر، العناصر، والكون نفسه، <strong>انصاعت له ليس كمعلم، بل كربّ عليها</strong>.
+    </p>
+
+    <h2>١. البحر والرياح: "فسكن هدوء عظيم"</h2>
+    <blockquote>
+      "؟» 39فَقَامَ وَانْتَهَرَ الرِّيحَ، وَقَالَ لِلْبَحْرِ:«اسْكُتْ! اِبْكَمْ!». فَسَكَنَتِ الرِّيحُ وَصَارَ هُدُوءٌ عَظِيمٌ." (مرقس ٤: ٣٩)
+    </blockquote>
+    <p>
+      لم يُصلِّ يسوع، ولم يطلب من الله أن يُسكت العاصفة. بل <strong>انتهر</strong> الريح والبحر، كما يفعل السيد مع عبيده. 
+      الطبيعة لا تستجيب لأمر البشر، لكنها خضعت له كخالقها.
+    </p>
+
+    <h2>٢. شجرة التين: "لا يأكل أحد منك ثمرًا إلى الأبد"</h2>
+    <blockquote>
+      "14فَأَجَابَ يَسُوعُ وَقَالَ لَهَا:«لاَ يَأْكُلْ أَحَدٌ مِنْكِ ثَمَرًا بَعْدُ إِلَى الأَبَدِ!»" (مرقس ١١: ١٤)
+    </blockquote>
+    <p>
+      بكلمة واحدة، جُفّت شجرة. لم يكن الأمر عن الجوع، بل عن <strong>سلطة الكلمة</strong>. 
+      فالطبيعة تسمع صوته، لأنه الذي قال: <em>"بكلمته صارت السموات"</em> (مزمور ٣٣: ٦).
+    </p>
+
+    <h2>٣. المشي على الماء: "أنا هو، لا تخفوا"</h2>
+    <blockquote>
+      "25وَفِي الْهَزِيعِ الرَّابعِ مِنَ اللَّيْلِ مَضَى إِلَيْهِمْ يَسُوعُ مَاشِيًا عَلَى الْبَحْرِ." (متى ١٤: ٢٥)
+    </blockquote>
+    <p>
+      الجاذبية، القوانين الفيزيائية، كلها توقفت أمامه. 
+      لأنه لا يُخضع نفسه للطبيعة، بل <strong>الطبيعة تخضع له</strong>.
+    </p>
+
+    <h2>٤. الماء عصيرًا: "ما فعله في عرس قانا"</h2>
+    <blockquote>
+      ". 9فَلَمَّا ذَاقَ رَئِيسُ الْمُتَّكَإِ الْمَاءَ الْمُتَحَوِّلَ خَمْرًا، وَلَمْ يَكُنْ يَعْلَمُ مِنْ أَيْنَ هِيَ،" (يوحنا ٢: ٩)
+    </blockquote>
+    <p>
+      لم يُحوّل الماء إلى عصير، بل إلى خمر جيدة. 
+      هذه معجزة <strong>تتحدى التطور والزمن</strong>، وتُظهر سيطرته على المادة نفسها.
+    </p>
+
+    <h2>٥. الخبز والسمك: "اشبعوا من القليل"</h2>
+    <blockquote>
+      "20فَأَكَلَ الْجَمِيعُ وَشَبِعُوا. ثُمَّ رَفَعُوا مَا فَضَلَ مِنَ الْكِسَرِ اثْنَتَيْ عَشْرَةَ قُفَّةً مَمْلُوءةً." (متى ١٤: ٢٠)
+    </blockquote>
+    <p>
+      لم يُقسّم الطعام، بل <strong>تضاعف</strong> في يديه. 
+      لأنه الذي يُطعم كل ذوات الحياة (مزمور ١٤٥: ١٦)، والقائم على كل شيء.
+    </p>
+
+    <h2>٦. الشفاء من بعد: "لقد شفيت"</h2>
+    <blockquote>
+      "». 13ثُمَّ قَالَ يَسُوعُ لِقَائِدِ الْمِئَةِ: «اذْهَبْ، وَكَمَا آمَنْتَ لِيَكُنْ لَكَ». فَبَرَأَ غُلاَمُهُ فِي تِلْكَ السَّاعَةِ." (متى ٨: ١٣)
+    </blockquote>
+    <p>
+      لم يلمسه، ولم يُصلِّ بطول، بل قال: "اذهب، يكن لك كما آمنت". 
+      <strong>كلمة واحدة منه تُعيد النظام للجسد المُنهار</strong>.
+    </p>
+
+    <h2>٧. لماذا هذه الشهادة مهمة؟</h2>
+    <p>
+      لأن الطبيعة لا تطيع البشر، ولا تُطيع الملائكة. 
+      لكنها <strong>انصاعت لكلمة يسوع</strong>، لأنه ليس مخلوقًا، بل <strong>الخالق الذي يمسك كل الأشياء بكلمته</strong> (عبرانيين ١: ٣).
+    </p>
+    <p>
+      فمتى خضع البحر لكلمته، وتحوّل الماء إلى خمر، وجدت الحياة حيث كان الموت — فقد أثبت أن يسوع هو <strong>الرب، إله الطبيعة</strong>.
+    </p>
+  </main>
+
+  <div class="navigation">
+    <p style="font-size: 1.6rem; color: #bbb;">السابق والتالي:</p>
+    <div class="nav-links">
+      <a href="شهاده-الملائكه-والشياطين.html"><i class="fas fa-arrow-right"></i> السابق: الملائكة والشياطين</a>
+      <a href="كورس لاهوت العقيده تجربه 2.html"><i class="fas fa-home"></i> الرئيسية</a>
+      <a href="شهاده ميلاد العجيب و قيامته.html"><i class="fas fa-arrow-left"></i> التالي: الميلاد العجيب و القيامه</a>
+    </div>
+  </div>
+
+  <!-- زر الطباعة -->
+  <button class="print-btn" onclick="window.print()">
+    <i class="fas fa-print"></i> اطبع هذه الصفحة
+  </button>
+
+  <!-- اسم المؤلف -->
+  <div class="footer-name">
+    Kyrlos Raouf
+  </div>
+
+  <!-- زر العودة إلى الأعلى -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // إنشاء النجوم العشوائية
+    const starsContainer = document.getElementById('stars');
+    const starCount = 200;
+    for (let i = 0; i < starCount; i++) {
+      const star = document.createElement('div');
+      star.classList.add('star');
+      const size = Math.random() * 3 + 1;
+      star.style.width = `${size}px`;
+      star.style.height = `${size}px`;
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.top = `${Math.random() * 100}%`;
+      const duration = Math.random() * 5 + 3;
+      const delay = Math.random() * 5;
+      star.style.animationDuration = `${duration}s`;
+      star.style.animationDelay = `${delay}s`;
+      starsContainer.appendChild(star);
+    }
+
+    // تفعيل زر العودة عند التمرير
+    const backToTop = document.querySelector('.back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTop.classList.add('show');
+      } else {
+        backToTop.classList.remove('show');
+      }
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+</body>
+</html>
